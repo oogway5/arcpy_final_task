@@ -1,0 +1,26 @@
+[
+    {
+        "Parcel_Name": "P-01",
+        "Inside_Buildings_Code": "B9, B10",
+        "Total_Residential_Area": 69577.53786469629,
+        "Total_Commercial_Area": 0
+    },
+    {
+        "Parcel_Name": "P-02",
+        "Inside_Buildings_Code": "B4, B5, B6, B7",
+        "Total_Residential_Area": 20692.377737755458,
+        "Total_Commercial_Area": 70723.25192397872
+    },
+    {
+        "Parcel_Name": "P-03",
+        "Inside_Buildings_Code": "B8",
+        "Total_Residential_Area": 0,
+        "Total_Commercial_Area": 110913.14767004336
+    },
+    {
+        "Parcel_Name": "P-04",
+        "Inside_Buildings_Code": "B1, B2, B3",
+        "Total_Residential_Area": 46808.296990994844,
+        "Total_Commercial_Area": 19270.12208603066
+    }
+]
